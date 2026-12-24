@@ -1,0 +1,1156 @@
+[
+ {
+  "name": "50th BCS",
+  "bcs": 50,
+  "date": "2026-01-30",
+  "kind": "general",
+  "note": "১৮২ প্রশ্ন",
+  "questions": 182,
+  "sections": {
+   "bangla": 29,
+   "english": 30,
+   "bangladesh": 21,
+   "international": 27,
+   "geography": 5,
+   "science": 18,
+   "computer": 14,
+   "math": 14,
+   "mental": 10,
+   "ethics": 14
+  },
+  "subjects": {
+   "international-affairs": 27,
+   "bangladesh-affairs": 21,
+   "english-language": 19,
+   "general-science": 18,
+   "bangla-bhasha": 16,
+   "computer-ict": 14,
+   "ethics-governance": 14,
+   "math": 14,
+   "bangla-sahitya": 13,
+   "english-literature": 11,
+   "mental-ability": 10,
+   "geography-environment": 5
+  }
+ },
+ {
+  "name": "49th BCS",
+  "bcs": 49,
+  "date": "2025-10-10",
+  "kind": "special",
+  "note": "স্পেশাল (এডুকেশন), ১০০ প্রশ্ন",
+  "questions": 100,
+  "sections": {
+   "bangla": 21,
+   "english": 20,
+   "bangladesh": 17,
+   "international": 17,
+   "geography": 5,
+   "science": 1,
+   "math": 15,
+   "mental": 4
+  },
+  "subjects": {
+   "bangladesh-affairs": 17,
+   "international-affairs": 17,
+   "bangla-bhasha": 15,
+   "english-language": 15,
+   "math": 15,
+   "bangla-sahitya": 6,
+   "english-literature": 5,
+   "geography-environment": 5,
+   "mental-ability": 4,
+   "general-science": 1
+  }
+ },
+ {
+  "name": "48th BCS",
+  "bcs": 48,
+  "date": "2025-07-18",
+  "kind": "special",
+  "note": "স্পেশাল (হেলথ), ১০০ প্রশ্ন",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 21,
+   "bangladesh": 18,
+   "international": 17,
+   "geography": 4,
+   "computer": 1,
+   "math": 17,
+   "mental": 2
+  },
+  "subjects": {
+   "bangladesh-affairs": 18,
+   "international-affairs": 17,
+   "math": 17,
+   "english-language": 16,
+   "bangla-bhasha": 14,
+   "bangla-sahitya": 6,
+   "english-literature": 5,
+   "geography-environment": 4,
+   "mental-ability": 2,
+   "computer-ict": 1
+  }
+ },
+ {
+  "name": "47th BCS",
+  "bcs": 47,
+  "date": "2025-09-19",
+  "kind": "general",
+  "note": "পূর্ণ প্রিলি (General), ২০০ প্রশ্ন",
+  "questions": 200,
+  "sections": {
+   "bangla": 35,
+   "english": 35,
+   "bangladesh": 30,
+   "international": 20,
+   "geography": 10,
+   "science": 15,
+   "computer": 15,
+   "math": 15,
+   "mental": 15,
+   "ethics": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 30,
+   "english-language": 20,
+   "international-affairs": 20,
+   "bangla-sahitya": 19,
+   "bangla-bhasha": 16,
+   "computer-ict": 15,
+   "english-literature": 15,
+   "general-science": 15,
+   "math": 15,
+   "mental-ability": 15,
+   "ethics-governance": 10,
+   "geography-environment": 10
+  }
+ },
+ {
+  "name": "46th BCS",
+  "bcs": 46,
+  "date": "2024-04-26",
+  "kind": "general",
+  "note": "পূর্ণ প্রিলি (General, কোড কপোতাক্ষ), ২০০ প্রশ্ন",
+  "questions": 200,
+  "sections": {
+   "bangla": 35,
+   "english": 37,
+   "bangladesh": 30,
+   "international": 20,
+   "geography": 10,
+   "science": 15,
+   "computer": 15,
+   "math": 15,
+   "mental": 13,
+   "ethics": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 30,
+   "english-language": 27,
+   "bangla-sahitya": 20,
+   "international-affairs": 20,
+   "bangla-bhasha": 15,
+   "computer-ict": 15,
+   "general-science": 15,
+   "math": 15,
+   "mental-ability": 13,
+   "english-literature": 10,
+   "ethics-governance": 10,
+   "geography-environment": 10
+  }
+ },
+ {
+  "name": "45th BCS",
+  "bcs": 45,
+  "date": "2023-05-19",
+  "kind": "general",
+  "note": "পূর্ণ প্রিলি (General, কোড মনপুরা), ২০০ প্রশ্ন",
+  "questions": 200,
+  "sections": {
+   "bangla": 35,
+   "english": 35,
+   "bangladesh": 30,
+   "international": 18,
+   "geography": 12,
+   "science": 16,
+   "computer": 15,
+   "math": 15,
+   "mental": 14,
+   "ethics": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 30,
+   "english-language": 26,
+   "bangla-sahitya": 20,
+   "international-affairs": 18,
+   "general-science": 16,
+   "bangla-bhasha": 15,
+   "computer-ict": 15,
+   "math": 15,
+   "mental-ability": 14,
+   "geography-environment": 12,
+   "ethics-governance": 10,
+   "english-literature": 9
+  }
+ },
+ {
+  "name": "44th BCS",
+  "bcs": 44,
+  "date": "2022-05-27",
+  "kind": "general",
+  "note": "পূর্ণ প্রিলি (General, কোড হেমন্ত), ২০০ প্রশ্ন",
+  "questions": 200,
+  "sections": {
+   "bangla": 35,
+   "english": 35,
+   "bangladesh": 30,
+   "international": 20,
+   "geography": 10,
+   "science": 15,
+   "computer": 15,
+   "math": 15,
+   "mental": 15,
+   "ethics": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 30,
+   "bangla-sahitya": 21,
+   "english-language": 20,
+   "international-affairs": 20,
+   "computer-ict": 15,
+   "english-literature": 15,
+   "general-science": 15,
+   "math": 15,
+   "mental-ability": 15,
+   "bangla-bhasha": 14,
+   "ethics-governance": 10,
+   "geography-environment": 10
+  }
+ },
+ {
+  "name": "43rd BCS",
+  "bcs": 43,
+  "date": "2021-10-29",
+  "kind": "general",
+  "note": "পূর্ণ প্রিলি (General, কোড নীলকণ্ঠ), ২০০ প্রশ্ন",
+  "questions": 200,
+  "sections": {
+   "bangla": 35,
+   "english": 35,
+   "bangladesh": 30,
+   "international": 20,
+   "geography": 11,
+   "science": 10,
+   "computer": 19,
+   "math": 17,
+   "mental": 13,
+   "ethics": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 30,
+   "international-affairs": 20,
+   "bangla-sahitya": 19,
+   "computer-ict": 19,
+   "english-language": 19,
+   "math": 17,
+   "bangla-bhasha": 16,
+   "english-literature": 16,
+   "mental-ability": 13,
+   "geography-environment": 11,
+   "ethics-governance": 10,
+   "general-science": 10
+  }
+ },
+ {
+  "name": "42nd BCS (Special-Health)",
+  "bcs": 42,
+  "date": "2021-02-26",
+  "kind": "special",
+  "note": "স্পেশাল (হেলথ) General Part, কোড সুরমা, ১০০ প্রশ্ন",
+  "questions": 100,
+  "sections": {
+   "bangla": 22,
+   "english": 21,
+   "bangladesh": 19,
+   "international": 18,
+   "geography": 3,
+   "math": 14,
+   "mental": 3
+  },
+  "subjects": {
+   "bangladesh-affairs": 19,
+   "international-affairs": 18,
+   "bangla-bhasha": 17,
+   "english-language": 17,
+   "math": 14,
+   "bangla-sahitya": 5,
+   "english-literature": 4,
+   "geography-environment": 3,
+   "mental-ability": 3
+  }
+ },
+ {
+  "name": "41st BCS",
+  "bcs": 41,
+  "date": "2021-03-19",
+  "kind": "general",
+  "note": "পূর্ণ প্রিলি (General, কোড হাসনাহেনা), ২০০ প্রশ্ন",
+  "questions": 200,
+  "sections": {
+   "bangla": 35,
+   "english": 36,
+   "bangladesh": 31,
+   "international": 20,
+   "geography": 10,
+   "science": 15,
+   "computer": 15,
+   "math": 19,
+   "mental": 9,
+   "ethics": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 31,
+   "english-language": 21,
+   "bangla-sahitya": 20,
+   "international-affairs": 20,
+   "math": 19,
+   "bangla-bhasha": 15,
+   "computer-ict": 15,
+   "english-literature": 15,
+   "general-science": 15,
+   "ethics-governance": 10,
+   "geography-environment": 10,
+   "mental-ability": 9
+  }
+ },
+ {
+  "name": "40th BCS",
+  "bcs": 40,
+  "date": "2019-05-03",
+  "kind": "general",
+  "note": "পূর্ণ প্রিলি (General, কোড সুরমা), ২০০ প্রশ্ন",
+  "questions": 200,
+  "sections": {
+   "bangla": 35,
+   "english": 35,
+   "bangladesh": 30,
+   "international": 20,
+   "geography": 10,
+   "science": 15,
+   "computer": 15,
+   "math": 15,
+   "mental": 15,
+   "ethics": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 30,
+   "english-language": 20,
+   "international-affairs": 20,
+   "bangla-sahitya": 19,
+   "bangla-bhasha": 16,
+   "computer-ict": 15,
+   "english-literature": 15,
+   "general-science": 15,
+   "math": 15,
+   "mental-ability": 15,
+   "ethics-governance": 10,
+   "geography-environment": 10
+  }
+ },
+ {
+  "name": "39th BCS",
+  "bcs": 39,
+  "date": "2018-08-03",
+  "kind": "special",
+  "note": "স্পেশাল (হেলথ) General Part, ১০০ প্রশ্ন",
+  "questions": 100,
+  "sections": {
+   "bangla": 21,
+   "english": 22,
+   "bangladesh": 18,
+   "international": 20,
+   "science": 1,
+   "math": 14,
+   "mental": 4
+  },
+  "subjects": {
+   "english-language": 20,
+   "international-affairs": 20,
+   "bangladesh-affairs": 18,
+   "math": 14,
+   "bangla-bhasha": 13,
+   "bangla-sahitya": 8,
+   "mental-ability": 4,
+   "english-literature": 2,
+   "general-science": 1
+  }
+ },
+ {
+  "name": "38th BCS",
+  "bcs": 38,
+  "date": "2017-12-29",
+  "kind": "general",
+  "note": "পূর্ণ প্রিলি (General), ২০০ প্রশ্ন",
+  "questions": 200,
+  "sections": {
+   "bangla": 35,
+   "english": 35,
+   "bangladesh": 30,
+   "international": 20,
+   "geography": 10,
+   "science": 15,
+   "computer": 15,
+   "math": 15,
+   "mental": 15,
+   "ethics": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 30,
+   "english-language": 24,
+   "bangla-sahitya": 20,
+   "international-affairs": 20,
+   "bangla-bhasha": 15,
+   "computer-ict": 15,
+   "general-science": 15,
+   "math": 15,
+   "mental-ability": 15,
+   "english-literature": 11,
+   "ethics-governance": 10,
+   "geography-environment": 10
+  }
+ },
+ {
+  "name": "37th BCS",
+  "bcs": 37,
+  "date": "2016-09-30",
+  "kind": "general",
+  "note": "পূর্ণ প্রিলি (General, কোড চিত্রা), ২০০ প্রশ্ন",
+  "questions": 200,
+  "sections": {
+   "bangla": 35,
+   "english": 35,
+   "bangladesh": 30,
+   "international": 20,
+   "geography": 10,
+   "science": 15,
+   "computer": 15,
+   "math": 15,
+   "mental": 15,
+   "ethics": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 30,
+   "bangla-sahitya": 23,
+   "english-language": 20,
+   "international-affairs": 20,
+   "computer-ict": 15,
+   "english-literature": 15,
+   "general-science": 15,
+   "math": 15,
+   "mental-ability": 15,
+   "bangla-bhasha": 12,
+   "ethics-governance": 10,
+   "geography-environment": 10
+  }
+ },
+ {
+  "name": "36th BCS",
+  "bcs": 36,
+  "date": "2016-01-08",
+  "kind": "general",
+  "note": "পূর্ণ প্রিলি (General, কোড দোলনচাঁপা), ২০০ প্রশ্ন",
+  "questions": 200,
+  "sections": {
+   "bangla": 35,
+   "english": 35,
+   "bangladesh": 33,
+   "international": 20,
+   "geography": 7,
+   "science": 15,
+   "computer": 15,
+   "math": 15,
+   "mental": 15,
+   "ethics": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 33,
+   "bangla-sahitya": 22,
+   "international-affairs": 20,
+   "english-literature": 18,
+   "english-language": 17,
+   "computer-ict": 15,
+   "general-science": 15,
+   "math": 15,
+   "mental-ability": 15,
+   "bangla-bhasha": 13,
+   "ethics-governance": 10,
+   "geography-environment": 7
+  }
+ },
+ {
+  "name": "35th BCS",
+  "bcs": 35,
+  "date": "2015-03-06",
+  "kind": "general",
+  "note": "পূর্ণ প্রিলি (General, কোড চামেলি), ২০০ প্রশ্ন",
+  "questions": 200,
+  "sections": {
+   "bangla": 35,
+   "english": 35,
+   "bangladesh": 30,
+   "international": 20,
+   "geography": 10,
+   "science": 15,
+   "computer": 15,
+   "math": 15,
+   "mental": 15,
+   "ethics": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 30,
+   "english-language": 23,
+   "bangla-sahitya": 20,
+   "international-affairs": 20,
+   "bangla-bhasha": 15,
+   "computer-ict": 15,
+   "general-science": 15,
+   "math": 15,
+   "mental-ability": 15,
+   "english-literature": 12,
+   "ethics-governance": 10,
+   "geography-environment": 10
+  }
+ },
+ {
+  "name": "34th BCS",
+  "bcs": 34,
+  "date": "2013-05-24",
+  "kind": "general",
+  "note": "প্রিলি ১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 6,
+   "bangladesh": 10,
+   "international": 18,
+   "geography": 4,
+   "science": 20,
+   "computer": 1,
+   "math": 13,
+   "mental": 7,
+   "ethics": 1
+  },
+  "subjects": {
+   "bangla-sahitya": 20,
+   "general-science": 20,
+   "international-affairs": 18,
+   "math": 13,
+   "bangladesh-affairs": 10,
+   "mental-ability": 7,
+   "english-language": 6,
+   "geography-environment": 4,
+   "computer-ict": 1,
+   "ethics-governance": 1
+  }
+ },
+ {
+  "name": "33rd BCS",
+  "bcs": 33,
+  "date": "2012-06-01",
+  "kind": "general",
+  "note": "প্রিলি ১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 20,
+   "bangladesh": 14,
+   "international": 4,
+   "geography": 2,
+   "science": 19,
+   "computer": 1,
+   "math": 20
+  },
+  "subjects": {
+   "english-language": 20,
+   "math": 20,
+   "general-science": 19,
+   "bangladesh-affairs": 14,
+   "bangla-bhasha": 10,
+   "bangla-sahitya": 10,
+   "international-affairs": 4,
+   "geography-environment": 2,
+   "computer-ict": 1
+  }
+ },
+ {
+  "name": "32nd BCS",
+  "bcs": 32,
+  "date": "2012-03-03",
+  "kind": "general",
+  "note": "প্রিলি ১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 20,
+   "bangladesh": 11,
+   "international": 9,
+   "geography": 3,
+   "science": 14,
+   "computer": 3,
+   "math": 20
+  },
+  "subjects": {
+   "english-language": 20,
+   "math": 20,
+   "general-science": 14,
+   "bangla-bhasha": 11,
+   "bangladesh-affairs": 11,
+   "bangla-sahitya": 9,
+   "international-affairs": 9,
+   "computer-ict": 3,
+   "geography-environment": 3
+  }
+ },
+ {
+  "name": "31st BCS",
+  "bcs": 31,
+  "date": "2011-05-27",
+  "kind": "general",
+  "note": "প্রিলি ১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 20,
+   "bangladesh": 10,
+   "international": 10,
+   "science": 19,
+   "computer": 1,
+   "math": 20
+  },
+  "subjects": {
+   "english-language": 20,
+   "math": 20,
+   "general-science": 19,
+   "bangla-sahitya": 13,
+   "bangladesh-affairs": 10,
+   "international-affairs": 10,
+   "bangla-bhasha": 7,
+   "computer-ict": 1
+  }
+ },
+ {
+  "name": "30th BCS",
+  "bcs": 30,
+  "date": "2010-07-30",
+  "kind": "general",
+  "note": "প্রিলি ১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন (২টি বাতিল প্রশ্নসহ)",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 20,
+   "bangladesh": 10,
+   "international": 10,
+   "geography": 4,
+   "science": 15,
+   "computer": 1,
+   "math": 20
+  },
+  "subjects": {
+   "english-language": 20,
+   "math": 20,
+   "general-science": 15,
+   "bangla-sahitya": 12,
+   "bangladesh-affairs": 10,
+   "international-affairs": 10,
+   "bangla-bhasha": 8,
+   "geography-environment": 4,
+   "computer-ict": 1
+  }
+ },
+ {
+  "name": "29th BCS",
+  "bcs": 29,
+  "date": "2009-08-14",
+  "kind": "general",
+  "note": "প্রিলি ১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন (১টি বাতিল প্রশ্নসহ)",
+  "questions": 100,
+  "sections": {
+   "bangla": 22,
+   "english": 20,
+   "bangladesh": 13,
+   "international": 12,
+   "geography": 1,
+   "science": 21,
+   "computer": 1,
+   "math": 10
+  },
+  "subjects": {
+   "general-science": 21,
+   "bangla-sahitya": 16,
+   "english-language": 15,
+   "bangladesh-affairs": 13,
+   "international-affairs": 12,
+   "math": 10,
+   "bangla-bhasha": 6,
+   "english-literature": 5,
+   "computer-ict": 1,
+   "geography-environment": 1
+  }
+ },
+ {
+  "name": "28th BCS",
+  "bcs": 28,
+  "date": "2008-11-28",
+  "kind": "general",
+  "note": "প্রিলি ১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন (১টি বাতিল + কয়েকটি ত্রুটিপূর্ণসহ)",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 26,
+   "bangladesh": 10,
+   "international": 10,
+   "geography": 4,
+   "science": 19,
+   "computer": 1,
+   "mental": 10
+  },
+  "subjects": {
+   "english-language": 23,
+   "bangla-sahitya": 19,
+   "general-science": 19,
+   "bangladesh-affairs": 10,
+   "international-affairs": 10,
+   "mental-ability": 10,
+   "geography-environment": 4,
+   "english-literature": 3,
+   "bangla-bhasha": 1,
+   "computer-ict": 1
+  }
+ },
+ {
+  "name": "27th BCS",
+  "bcs": 27,
+  "date": "2005-11-18",
+  "kind": "general",
+  "note": "১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন (২টি বাতিল + ১টি ত্রুটিপূর্ণসহ)",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 20,
+   "bangladesh": 20,
+   "international": 20,
+   "science": 10,
+   "math": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 20,
+   "english-language": 20,
+   "international-affairs": 20,
+   "bangla-sahitya": 13,
+   "general-science": 10,
+   "math": 10,
+   "bangla-bhasha": 7
+  }
+ },
+ {
+  "name": "26th BCS",
+  "bcs": 26,
+  "date": "2004-12-13",
+  "kind": "special",
+  "note": "২০০ নম্বর (Special, General Education, কোড সুরমা), ২০০ প্রশ্ন (কয়েকটি ত্রুটিপূর্ণ/সময়সাপেক্ষসহ)",
+  "questions": 200,
+  "sections": {
+   "bangla": 40,
+   "english": 40,
+   "bangladesh": 40,
+   "international": 40,
+   "science": 19,
+   "math": 21
+  },
+  "subjects": {
+   "bangladesh-affairs": 40,
+   "english-language": 40,
+   "international-affairs": 40,
+   "bangla-sahitya": 28,
+   "math": 21,
+   "general-science": 19,
+   "bangla-bhasha": 12
+  }
+ },
+ {
+  "name": "25th BCS",
+  "bcs": 25,
+  "date": "2004-03-09",
+  "kind": "general",
+  "note": "১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন (১টি override + কয়েকটি ত্রুটিপূর্ণ/সময়সাপেক্ষসহ)",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 20,
+   "bangladesh": 21,
+   "international": 20,
+   "science": 6,
+   "math": 13
+  },
+  "subjects": {
+   "bangladesh-affairs": 21,
+   "english-language": 20,
+   "international-affairs": 20,
+   "math": 13,
+   "bangla-bhasha": 10,
+   "bangla-sahitya": 10,
+   "general-science": 6
+  }
+ },
+ {
+  "name": "24th BCS",
+  "bcs": 24,
+  "date": "2003-08-08",
+  "kind": "general",
+  "note": "১০০ নম্বর (General, কোড পদ্ম; পুনরায় অনুষ্ঠিত), ১০০ প্রশ্ন (২টি ত্রুটিপূর্ণ + কয়েকটি সময়সাপেক্ষসহ)",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 20,
+   "bangladesh": 20,
+   "international": 20,
+   "science": 10,
+   "math": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 20,
+   "english-language": 20,
+   "international-affairs": 20,
+   "bangla-sahitya": 11,
+   "general-science": 10,
+   "math": 10,
+   "bangla-bhasha": 9
+  }
+ },
+ {
+  "name": "24th BCS (Cancelled)",
+  "bcs": 24,
+  "date": "2003-02-28",
+  "kind": "cancelled",
+  "note": "১০০ নম্বর (General, কোড দোয়েল; বাতিলকৃত মূল পরীক্ষা), ১০০ প্রশ্ন (১টি override + Q17-20 ছবি থেকে পড়া)",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 20,
+   "bangladesh": 20,
+   "international": 21,
+   "geography": 1,
+   "science": 8,
+   "computer": 1,
+   "math": 9
+  },
+  "subjects": {
+   "international-affairs": 21,
+   "bangladesh-affairs": 20,
+   "english-language": 20,
+   "bangla-sahitya": 13,
+   "math": 9,
+   "general-science": 8,
+   "bangla-bhasha": 7,
+   "computer-ict": 1,
+   "geography-environment": 1
+  }
+ },
+ {
+  "name": "23rd BCS",
+  "bcs": 23,
+  "date": "2001-03-23",
+  "kind": "general",
+  "note": "১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন (Q15 ছবি-স্টেম সংশোধন + কয়েকটি সময়সাপেক্ষ/বিতর্কিতসহ)",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 20,
+   "bangladesh": 4,
+   "international": 21,
+   "science": 24,
+   "computer": 1,
+   "math": 10
+  },
+  "subjects": {
+   "general-science": 24,
+   "international-affairs": 21,
+   "english-language": 20,
+   "bangla-bhasha": 13,
+   "math": 10,
+   "bangla-sahitya": 7,
+   "bangladesh-affairs": 4,
+   "computer-ict": 1
+  }
+ },
+ {
+  "name": "22nd BCS",
+  "bcs": 22,
+  "date": "2001-02-02",
+  "kind": "general",
+  "note": "১০০ নম্বর (General, কোড চামেলী), ১০০ প্রশ্ন (৭টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান + ২টি ত্রুটিপূর্ণ + ছবি-স্টেম ও RC প্যাসেজসহ)",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 20,
+   "bangladesh": 22,
+   "international": 17,
+   "geography": 3,
+   "science": 8,
+   "math": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 22,
+   "english-language": 20,
+   "bangla-sahitya": 17,
+   "international-affairs": 17,
+   "math": 10,
+   "general-science": 8,
+   "bangla-bhasha": 3,
+   "geography-environment": 3
+  }
+ },
+ {
+  "name": "21st BCS",
+  "bcs": 21,
+  "date": "1999-12-24",
+  "kind": "general",
+  "note": "১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন (৫টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান + analogy ও ২টি RC প্যাসেজসহ)",
+  "questions": 100,
+  "sections": {
+   "bangla": 21,
+   "english": 20,
+   "bangladesh": 19,
+   "international": 20,
+   "science": 9,
+   "computer": 1,
+   "math": 10
+  },
+  "subjects": {
+   "english-language": 20,
+   "international-affairs": 20,
+   "bangladesh-affairs": 19,
+   "bangla-sahitya": 11,
+   "bangla-bhasha": 10,
+   "math": 10,
+   "general-science": 9,
+   "computer-ict": 1
+  }
+ },
+ {
+  "name": "20th BCS",
+  "bcs": 20,
+  "date": "1998-12-11",
+  "kind": "general",
+  "note": "১০০ নম্বর (General, কোড পদ্ম), ১০০ প্রশ্ন (৩টি ব্ল্যাঙ্ক সমাধান + analogy ও RC প্যাসেজসহ)",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 20,
+   "bangladesh": 20,
+   "international": 20,
+   "science": 9,
+   "computer": 1,
+   "math": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 20,
+   "english-language": 20,
+   "international-affairs": 20,
+   "bangla-sahitya": 11,
+   "math": 10,
+   "bangla-bhasha": 9,
+   "general-science": 9,
+   "computer-ict": 1
+  }
+ },
+ {
+  "name": "19th BCS",
+  "bcs": 19,
+  "date": "1998-12-11",
+  "kind": "special",
+  "note": "৫০ নম্বরের স্পেশাল বিসিএস (General অংশ, কোড শাপলা), ৫০ প্রশ্ন (agri/livestock-থিম; ৮টি ব্ল্যাঙ্ক সমাধানসহ)",
+  "questions": 50,
+  "sections": {
+   "bangla": 3,
+   "bangladesh": 23,
+   "international": 13,
+   "geography": 3,
+   "science": 7,
+   "computer": 1
+  },
+  "subjects": {
+   "bangladesh-affairs": 23,
+   "international-affairs": 13,
+   "general-science": 7,
+   "bangla-sahitya": 3,
+   "geography-environment": 3,
+   "computer-ict": 1
+  }
+ },
+ {
+  "name": "18th BCS",
+  "bcs": 18,
+  "date": "1996-10-10",
+  "kind": "general",
+  "note": "১০০ নম্বর (General, কোড দোয়েল), ১০০ প্রশ্ন (৪টি ব্ল্যাঙ্ক সমাধান + analogy, ২টি RC প্যাসেজ; Q34 override)",
+  "questions": 100,
+  "sections": {
+   "bangla": 21,
+   "english": 23,
+   "bangladesh": 16,
+   "international": 12,
+   "geography": 1,
+   "science": 12,
+   "math": 15
+  },
+  "subjects": {
+   "english-language": 23,
+   "bangla-bhasha": 18,
+   "bangladesh-affairs": 16,
+   "math": 15,
+   "general-science": 12,
+   "international-affairs": 12,
+   "bangla-sahitya": 3,
+   "geography-environment": 1
+  }
+ },
+ {
+  "name": "17th BCS",
+  "bcs": 17,
+  "date": "1995-01-01",
+  "kind": "general",
+  "note": "১০০ নম্বর (General, কোড পদ্ম), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ২টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান)",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 21,
+   "bangladesh": 16,
+   "international": 20,
+   "science": 8,
+   "computer": 1,
+   "math": 14
+  },
+  "subjects": {
+   "international-affairs": 20,
+   "english-language": 19,
+   "bangladesh-affairs": 16,
+   "math": 14,
+   "bangla-bhasha": 10,
+   "bangla-sahitya": 10,
+   "general-science": 8,
+   "english-literature": 2,
+   "computer-ict": 1
+  }
+ },
+ {
+  "name": "16th BCS",
+  "bcs": 16,
+  "date": "1994-01-01",
+  "kind": "general",
+  "note": "১০০ নম্বর (General, কোড শাপলা), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ২টি ব্ল্যাঙ্ক সমাধান; Q15 override; ১টি ডুপ্লিকেট প্রশ্ন)",
+  "questions": 100,
+  "sections": {
+   "bangla": 19,
+   "english": 21,
+   "bangladesh": 18,
+   "international": 19,
+   "science": 10,
+   "computer": 2,
+   "math": 11
+  },
+  "subjects": {
+   "english-language": 19,
+   "international-affairs": 19,
+   "bangladesh-affairs": 18,
+   "bangla-sahitya": 14,
+   "math": 11,
+   "general-science": 10,
+   "bangla-bhasha": 5,
+   "computer-ict": 2,
+   "english-literature": 2
+  }
+ },
+ {
+  "name": "15th BCS",
+  "bcs": 15,
+  "date": "1993-01-01",
+  "kind": "general",
+  "note": "১০০ নম্বর (General, কোড শাপলা), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৭টি ব্ল্যাঙ্ক সমাধান; Q7/Q60 override)",
+  "questions": 100,
+  "sections": {
+   "bangla": 19,
+   "english": 21,
+   "bangladesh": 20,
+   "international": 20,
+   "geography": 1,
+   "science": 9,
+   "math": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 20,
+   "international-affairs": 20,
+   "english-language": 15,
+   "bangla-sahitya": 11,
+   "math": 10,
+   "general-science": 9,
+   "bangla-bhasha": 8,
+   "english-literature": 6,
+   "geography-environment": 1
+  }
+ },
+ {
+  "name": "14th BCS",
+  "bcs": 14,
+  "date": "1992-01-01",
+  "kind": "general",
+  "note": "১০০ নম্বর (General, কোড পদ্ম), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৩টি ব্ল্যাঙ্ক সমাধান; Q23 override)",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 20,
+   "bangladesh": 20,
+   "international": 20,
+   "science": 9,
+   "math": 11
+  },
+  "subjects": {
+   "bangladesh-affairs": 20,
+   "international-affairs": 20,
+   "english-language": 18,
+   "bangla-bhasha": 11,
+   "math": 11,
+   "bangla-sahitya": 9,
+   "general-science": 9,
+   "english-literature": 2
+  }
+ },
+ {
+  "name": "13th BCS",
+  "bcs": 13,
+  "date": "1992-01-01",
+  "kind": "general",
+  "note": "১০০ নম্বর (General, কোড চামেলী; uttoron slug \"13rd-bcs\"), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৫টি ব্ল্যাঙ্ক সমাধান; Q64 override; অনেক সমীক্ষা-নির্ভর সময়সাপেক্ষ প্রশ্ন)",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 20,
+   "bangladesh": 20,
+   "international": 20,
+   "science": 10,
+   "math": 10
+  },
+  "subjects": {
+   "bangladesh-affairs": 20,
+   "international-affairs": 20,
+   "english-language": 15,
+   "bangla-sahitya": 11,
+   "general-science": 10,
+   "math": 10,
+   "bangla-bhasha": 9,
+   "english-literature": 5
+  }
+ }
+]

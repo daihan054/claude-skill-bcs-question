@@ -1,0 +1,11 @@
+{
+  "name": "bcs-preli-prep",
+  "version": "1.0.0",
+  "description": "BCS preliminary prep from 5,000+ real BCS MCQs: question patterns and trends, suggestions, previous questions, mock tests, new BCS-style questions and a daily newspaper digest.",
+  "author": {
+    "name": "daihan054"
+  },
+  "homepage": "https://github.com/daihan054/claude-skill-bcs-question",
+  "repository": "https://github.com/daihan054/claude-skill-bcs-question",
+  "keywords": ["bcs", "bangladesh", "civil-service", "preliminary", "mcq", "exam-prep"]
+}
