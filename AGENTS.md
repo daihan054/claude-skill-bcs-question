@@ -64,7 +64,8 @@ these steps instead. They take about a minute.
   Skills need **Settings → Capabilities → Code execution and file creation** to be on.
 - **Gemini app (gemini.google.com):**
   1. Download [the Gemini zip](https://github.com/daihan054/claude-skill-bcs-question/raw/main/dist/bcs-preli-prep-gemini.zip). It has `SKILL.md` at its first level, only `.md`, `.py` and `.txt`
-     files and the data split into small `.txt` parts, which Gemini's upload needs. The claude.ai zip and the
+     files and the data split into small `.txt` parts, which Gemini's upload needs. It is slimmed to under 1.5 million characters
+     (without the bank's long explanations), because Gemini refuses larger skills. The claude.ai zip and the
      `skills/bcs-preli-prep` folder do not work in Gemini.
   2. Open **Customize → Skills → Create → Upload** and choose that zip as it is.
 

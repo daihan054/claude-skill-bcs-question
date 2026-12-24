@@ -4,9 +4,9 @@
   dist/bcs-preli-prep.zip          claude.ai: the skill folder is the zip's root (bcs-preli-prep/SKILL.md)
   dist/bcs-preli-prep-gemini.zip   Gemini app: SKILL.md at the zip's first level, and only file types the
                                  Gemini upload dialog lists (MD, PY, TXT): every data/*.json becomes .txt parts
-                                 (each a JSON array of at most PART_BYTES)
+                                 (each a JSON array of at most PART_BYTES), MCQs slimmed to stay under GEMINI_MAX_CHARS
 """
-import re, sys, zipfile
+import json, re, sys, zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -14,15 +14,18 @@ SKILL = ROOT / "skills" / "bcs-preli-prep"
 PART_BYTES = 300_000
 GEMINI_TYPES = {".md", ".py", ".txt"}
 GEMINI_MAX_FILES = 100
-GEMINI_MAX_BYTES = 100 * 1024 * 1024
+# Not in Google's help page, but found by testing on gemini.google.com (Dec 2026): skills of 1.43M and 1.69M
+# characters uploaded; skills of 1.99M and 2.11M characters failed with "Couldn't upload the skill. Try again."
+# The limit follows characters (or tokens), not bytes.
+GEMINI_MAX_CHARS = 1_600_000
 
 FILES = [f for f in sorted(SKILL.rglob("*"))
          if f.is_file() and "__pycache__" not in f.parts and f.suffix != ".pyc" and not f.name.startswith(".")]
 
 
-def json_parts(path):
+def json_parts(path, text=None):
     """Split a '[\\n{rec},\\n{rec}\\n]' file into JSON arrays of whole records, each at most PART_BYTES."""
-    text = path.read_text(encoding="utf-8").strip()
+    text = (text if text is not None else path.read_text(encoding="utf-8")).strip()
     if len(text.encode("utf-8")) <= PART_BYTES:
         return [text + "\n"]
     recs = text[1:-1].strip().split(",\n")
@@ -50,11 +53,27 @@ def short_suggestion_name(stem):
     return right if right.startswith(left) else f"{left}-{right}"
 
 
+def slim_mcq(path):
+    """mcq.json without what Gemini can do without, so the whole skill stays under GEMINI_MAX_CHARS.
+    qbank.load() puts `at`, `sub` and the `ex` details back."""
+    recs = []
+    for r in json.loads(path.read_text(encoding="utf-8")):
+        r.pop("expl", None)
+        r.pop("file", None)
+        if r.get("a") is not None:
+            r.pop("at", None)
+        if r.get("sub") == r.get("topic"):
+            r.pop("sub", None)
+        r["ex"] = [e["n"] for e in r["ex"]]
+        recs.append(json.dumps(r, ensure_ascii=False, separators=(",", ":")))
+    return "[\n" + ",\n".join(recs) + "\n]\n"
+
+
 def gemini_entries():
     for f in FILES:
         rel = f.relative_to(SKILL)
         if rel.parts[0] == "data" and f.suffix == ".json":
-            parts = json_parts(f)
+            parts = json_parts(f, slim_mcq(f) if f.name == "mcq.json" else None)
             if len(parts) == 1:
                 yield f"data/{f.stem}.txt", parts[0].encode("utf-8")
             else:
@@ -96,9 +115,10 @@ def check_gemini(out):
             errors.append("SKILL.md is not at the zip's first level")
         if len(infos) > GEMINI_MAX_FILES:
             errors.append(f"{len(infos)} files, the limit is {GEMINI_MAX_FILES}")
-        total = sum(i.file_size for i in infos)
-        if total > GEMINI_MAX_BYTES:
-            errors.append(f"{total} bytes unzipped, the limit is {GEMINI_MAX_BYTES}")
+        chars = sum(len(z.read(i).decode("utf-8")) for i in infos)
+        print(f"  {chars:,} characters in all (Gemini refused 1.99M; keep under {GEMINI_MAX_CHARS:,})")
+        if chars > GEMINI_MAX_CHARS:
+            errors.append(f"{chars} characters; above about {GEMINI_MAX_CHARS} the Gemini upload fails")
         if len(set(names)) != len(names):
             errors.append("duplicate paths")
         for i in infos:

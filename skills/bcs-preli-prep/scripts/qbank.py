@@ -32,7 +32,20 @@ def _read(stem):
 
 
 def load():
-    return _read("mcq")
+    """The MCQs. The Gemini package stores them slimmer (no `expl`, `file`, redundant `at` or `sub`, and `ex` as
+    paper names only) to fit Gemini's upload size; this puts the missing fields back."""
+    qs = _read("mcq")
+    papers = None
+    for q in qs:
+        q.setdefault("sub", q["topic"])
+        if q.get("at") is None and q.get("a") is not None:
+            q["at"] = q["o"][q["a"]]
+        if q["ex"] and isinstance(q["ex"][0], str):
+            if papers is None:
+                papers = {e["name"]: {"n": e["name"], "bcs": e["bcs"], "date": e.get("date"), "kind": e["kind"]}
+                          for e in exams()}
+            q["ex"] = [dict(papers[n]) for n in q["ex"]]
+    return qs
 
 
 def exams():

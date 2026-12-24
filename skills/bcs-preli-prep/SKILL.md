@@ -114,5 +114,7 @@ Use these records only with their warning, never as clean practice. `mock_test.p
 - Facts that change (people in office, statistics, rankings) may be out of date in old questions. Check them before
   you teach them as current.
 - If the scripts cannot run, the data files are JSON arrays with one record per line; grep them. In the Gemini
-  upload the data is split into `data/mcq-NN.txt` and `data/exams.txt` parts of the same format; the scripts read
-  either form.
+  upload the data is split into `data/mcq-NN.txt` and `data/exams.txt` parts, slimmed to fit Gemini's upload size:
+  no `expl` or `file`, and `ex` holds paper names only (`exams.txt` has their number, date and kind). The scripts
+  read either form and fill the fields back in, but there `--explain` has no bank explanation to print, so
+  explain from what you know and check time-sensitive facts.
