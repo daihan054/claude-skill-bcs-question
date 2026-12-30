@@ -16,8 +16,8 @@ BCS in `data/mcq.json`.
   unfinished sentence ending in a dash that the option completes, as in "সেরিকালচার বলতে বোঝায়-". The dash style
   is common in Bangla, Bangladesh affairs, science and ethics, and in English as `––`.
 - **Negative stems** ("কোনটি সঠিক নয়?", "Which is NOT…") make up about 5–11% of a section. Do not overuse them.
-- **"উপরের সবগুলো" / "All of the above"** is common only in computer and ICT (about 20%) and in ethics (about 10%).
-  Elsewhere it is rare (0–5%).
+- **Catch-all options** ("উপরের সবগুলো", "উভয়ই", "কোনটিই নয়") belong to computer and ICT (about 22% of questions; about
+  9% have "all of the above") and ethics (about 9%). Elsewhere they are rare (0–6%).
 - **Statement sets** (i, ii, iii, "নিচের কোনটি সঠিক") are almost absent from BCS preliminaries (0–4%). Avoid them.
 
 ## Language and digits by section

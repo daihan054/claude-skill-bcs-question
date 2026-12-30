@@ -143,6 +143,7 @@ skills/bcs-preli-prep/                      the skill itself (Agent Skills forma
   SKILL.md                                  what the AI reads first: tasks and rules
   data/mcq.json                             the questions: a JSON array, one record per line
   data/exams.json                           every BCS paper: date, kind, section and subject counts
+  references/section-patterns.md            how each section is set: question types, traps, changes
   references/exam-patterns.md               measured patterns: marks, section share by era, trends, repeats
   references/syllabus.md                    section -> subject -> subtopic counts
   references/question-writing.md            how real BCS questions look, and rules for new ones
@@ -179,6 +180,10 @@ When the question bank gets new papers, rebuild the data and the zips, then comm
 python3 tools/build_data.py --repo /path/to/BCS-question-bank
 python3 tools/package.py
 ```
+
+The pattern summary in `SKILL.md` between the PATTERN markers is rebuilt too. `references/section-patterns.md` and the
+"What the setters really ask" list in `SKILL.md` were written from a full reading of the questions, so review them by hand
+when new papers come.
 
 Raise `version` in `.claude-plugin/plugin.json` and in `.claude-plugin/marketplace.json`, so that plugin users get
 the update. People who uploaded a zip (claude.ai, Gemini) must upload the new one again.

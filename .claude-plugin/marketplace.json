@@ -11,7 +11,7 @@
       "name": "bcs-preli-prep",
       "source": "./",
       "description": "BCS preliminary prep from 5,000+ real BCS MCQs: question patterns and trends, suggestions, previous questions, mock tests, new BCS-style questions and a daily newspaper digest.",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "category": "education",
       "keywords": ["bcs", "bangladesh", "civil-service", "preliminary", "mcq", "mock-test", "exam-prep"]
     }

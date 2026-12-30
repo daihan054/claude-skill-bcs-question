@@ -9,6 +9,11 @@ The skill is the folder [`skills/bcs-preli-prep/`](skills/bcs-preli-prep/). It f
 a `SKILL.md` file with `name` and `description` frontmatter, plus `data/`, `references/` and `scripts/`. The scripts
 need Python 3 and use only the standard library.
 
+**Only need to know the BCS question pattern, or cannot install anything?** You do not have to install the skill. Read
+[`skills/bcs-preli-prep/SKILL.md`](skills/bcs-preli-prep/SKILL.md): its first section, "The BCS pattern in one
+minute", gives the marks, the topics, the trends, the question style and real examples.
+[`section-patterns.md`](skills/bcs-preli-prep/references/section-patterns.md) goes deeper, section by section.
+
 Pick the section for the tool you are running in. Your normal rules about running commands still apply. If your
 tool asks the user to approve commands, ask before running them.
 
