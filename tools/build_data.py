@@ -34,7 +34,7 @@ SECTIONS = [
     ("ethics", "নৈতিকতা, মূল্যবোধ ও সুশাসন", "Ethics, values & good governance", ["ethics-governance"], 15, 10),
 ]
 SECTION_OF = {f: s[0] for s in SECTIONS for f in s[3]}
-ERAS = [("13th–34th BCS (1992–2013, mostly 100 marks)", 0, 34), ("35th–42nd BCS (2015–2021)", 35, 42),
+ERAS = [("10th–34th BCS (1989–2013, mostly 100 marks)", 0, 34), ("35th–42nd BCS (2015–2021)", 35, 42),
         ("43rd–50th BCS (2021–2026)", 43, 50)]
 RECENT = (35, 50)
 

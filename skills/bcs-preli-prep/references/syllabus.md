@@ -5,76 +5,76 @@ Counts of questions in the bank. *Recent* = 35th–50th BCS. Keys in `code` are 
 
 ## বাংলা ভাষা ও সাহিত্য / Bangla language & literature (`bangla`, 30 marks)
 
-### `bangla-bhasha` — 421 questions
+### `bangla-bhasha` — 451 questions
 
 | Subtopic | All | Recent |
 |---|---|---|
-| ব্যাকরণ ও ভাষা | 147 | 46 |
-| শব্দ-বানান-অর্থ | 61 | 0 |
+| ব্যাকরণ ও ভাষা | 152 | 46 |
+| শব্দ-বানান-অর্থ | 72 | 0 |
 | শব্দ ও অর্থ | 43 | 43 |
 | শব্দ, বানান ও অর্থ | 35 | 35 |
-| পদ, কারক ও প্রকরণ | 30 | 24 |
+| পদ, কারক ও প্রকরণ | 33 | 24 |
 | ধ্বনি ও বর্ণ | 26 | 25 |
+| বাক্য | 21 | 16 |
 | ভাষা ও অভিধান | 18 | 18 |
-| বাক্য | 18 | 16 |
-| বানান শুদ্ধি | 16 | 14 |
-| সমাস | 11 | 9 |
-| বাগধারা | 10 | 3 |
-| সন্ধি | 6 | 4 |
+| বানান শুদ্ধি | 17 | 14 |
+| বাগধারা | 15 | 3 |
+| সমাস | 12 | 9 |
+| সন্ধি | 7 | 4 |
 
-### `bangla-sahitya` — 542 questions
+### `bangla-sahitya` — 567 questions
 
 | Subtopic | All | Recent |
 |---|---|---|
-| কবি-লেখক-রচনা | 161 | 0 |
-| প্রাচীন ও মধ্যযুগ | 65 | 27 |
-| উপন্যাস ও কথাসাহিত্য | 59 | 18 |
+| কবি-লেখক-রচনা | 177 | 0 |
+| প্রাচীন ও মধ্যযুগ | 69 | 27 |
+| উপন্যাস ও কথাসাহিত্য | 62 | 18 |
 | কবি, লেখক ও রচনা | 55 | 55 |
 | পত্রিকা ও সংস্কৃতি | 47 | 12 |
 | কবি-সাহিত্যিক পরিচিতি | 45 | 45 |
 | প্রাচীন ও মধ্যযুগের সাহিত্য | 34 | 34 |
 | উপন্যাস | 30 | 30 |
 | কবিতা | 22 | 18 |
-| নাটক | 10 | 8 |
+| নাটক | 11 | 8 |
 | পত্রিকা ও সাহিত্য সংগঠন | 8 | 8 |
-| লোকসাহিত্য | 3 | 3 |
+| লোকসাহিত্য | 4 | 3 |
 | ছন্দ ও অলংকার | 3 | 3 |
 
 ## ইংরেজি ভাষা ও সাহিত্য / English language & literature (`english`, 30 marks)
 
-### `english-language` — 757 questions
+### `english-language` — 795 questions
 
 | Subtopic | All | Recent |
 |---|---|---|
-| Vocabulary (synonym, antonym, spelling, meaning) | 286 | 101 |
-| Parts of Speech | 119 | 96 |
-| Idioms, Phrases & Proverbs | 86 | 29 |
-| Clause & Sentence Types | 83 | 30 |
-| Preposition | 81 | 31 |
+| Vocabulary (synonym, antonym, spelling, meaning) | 298 | 101 |
+| Parts of Speech | 128 | 96 |
+| Clause & Sentence Types | 93 | 30 |
+| Idioms, Phrases & Proverbs | 89 | 29 |
+| Preposition | 85 | 31 |
 | Tense ও Conditional | 45 | 15 |
 | Voice | 28 | 18 |
 | Reading Comprehension | 21 | 0 |
 | Narration | 8 | 4 |
 
-### `english-literature` — 203 questions
+### `english-literature` — 213 questions
 
 | Subtopic | All | Recent |
 |---|---|---|
-| Poetry | 69 | 60 |
-| Drama | 49 | 45 |
-| Novel & Fiction | 48 | 44 |
+| Poetry | 70 | 60 |
+| Novel & Fiction | 52 | 44 |
+| Drama | 51 | 45 |
 | Literary Movement & Criticism | 24 | 21 |
-| Prose | 13 | 8 |
+| Prose | 16 | 8 |
 
 ## বাংলাদেশ বিষয়াবলি / Bangladesh affairs (`bangladesh`, 25 marks)
 
-### `bangladesh-affairs` — 824 questions
+### `bangladesh-affairs` — 878 questions
 
 | Subtopic | All | Recent |
 |---|---|---|
-| ইতিহাস ও মুক্তিযুদ্ধ | 242 | 138 |
-| ভূগোল ও কৃষি | 160 | 57 |
-| সমাজ, সংস্কৃতি, নৃগোষ্ঠী ও বিবিধ | 151 | 49 |
+| ইতিহাস ও মুক্তিযুদ্ধ | 256 | 138 |
+| ভূগোল ও কৃষি | 184 | 57 |
+| সমাজ, সংস্কৃতি, নৃগোষ্ঠী ও বিবিধ | 167 | 49 |
 | সংবিধান ও শাসনব্যবস্থা | 119 | 81 |
 | অর্থনীতি | 108 | 67 |
 | সাম্প্রতিক ঘটনাবলি | 27 | 27 |
@@ -82,13 +82,13 @@ Counts of questions in the bank. *Recent* = 35th–50th BCS. Keys in `code` are 
 
 ## আন্তর্জাতিক বিষয়াবলি / International affairs (`international`, 25 marks)
 
-### `international-affairs` — 713 questions
+### `international-affairs` — 759 questions
 
 | Subtopic | All | Recent |
 |---|---|---|
-| বিবিধ: ইতিহাস, সংস্কৃতি, আইন ও সাইবার | 283 | 94 |
-| আন্তর্জাতিক সংস্থা ও চুক্তি | 226 | 104 |
-| ভূরাজনীতি, নিরাপত্তা ও সংঘাত | 127 | 66 |
+| বিবিধ: ইতিহাস, সংস্কৃতি, আইন ও সাইবার | 298 | 94 |
+| আন্তর্জাতিক সংস্থা ও চুক্তি | 242 | 104 |
+| ভূরাজনীতি, নিরাপত্তা ও সংঘাত | 142 | 66 |
 | অর্থনীতি ও আর্থিক ব্যবস্থা | 43 | 23 |
 | জলবায়ু ও পরিবেশ | 34 | 30 |
 
@@ -106,24 +106,24 @@ Counts of questions in the bank. *Recent* = 35th–50th BCS. Keys in `code` are 
 
 ## সাধারণ বিজ্ঞান / General science (`science`, 15 marks)
 
-### `general-science` — 476 questions
+### `general-science` — 522 questions
 
 | Subtopic | All | Recent |
 |---|---|---|
-| পদার্থবিজ্ঞান | 164 | 45 |
-| জীববিজ্ঞান | 153 | 64 |
-| রসায়ন ও শক্তি | 92 | 39 |
-| মহাকাশ ও আধুনিক প্রযুক্তি | 38 | 17 |
-| পৃথিবী ও বায়ুমণ্ডল | 29 | 16 |
+| পদার্থবিজ্ঞান | 184 | 45 |
+| জীববিজ্ঞান | 160 | 64 |
+| রসায়ন ও শক্তি | 103 | 39 |
+| মহাকাশ ও আধুনিক প্রযুক্তি | 39 | 17 |
+| পৃথিবী ও বায়ুমণ্ডল | 36 | 16 |
 
 ## কম্পিউটার ও তথ্যপ্রযুক্তি / Computer & ICT (`computer`, 15 marks)
 
-### `computer-ict` — 201 questions
+### `computer-ict` — 203 questions
 
 | Subtopic | All | Recent |
 |---|---|---|
-| নেটওয়ার্ক ও ইন্টারনেট | 60 | 53 |
-| সফটওয়্যার, অ্যালগরিদম ও নিরাপত্তা | 43 | 41 |
+| নেটওয়ার্ক ও ইন্টারনেট | 61 | 53 |
+| সফটওয়্যার, অ্যালগরিদম ও নিরাপত্তা | 44 | 41 |
 | হার্ডওয়্যার, ইনপুট/আউটপুট ও প্রযুক্তি | 43 | 38 |
 | ডিজিটাল লজিক ও সংখ্যা পদ্ধতি | 21 | 21 |
 | ডেটাবেস ও ক্লাউড | 17 | 17 |
@@ -132,14 +132,14 @@ Counts of questions in the bank. *Recent* = 35th–50th BCS. Keys in `code` are 
 
 ## গাণিতিক যুক্তি / Mathematical reasoning (`math`, 20 marks)
 
-### `math` — 522 questions
+### `math` — 571 questions
 
 | Subtopic | All | Recent |
 |---|---|---|
-| পাটিগণিত | 183 | 58 |
-| বীজগণিত | 136 | 61 |
-| জ্যামিতি ও ত্রিকোণমিতি | 101 | 43 |
-| ধারা ও অনুক্রম | 36 | 23 |
+| পাটিগণিত | 210 | 58 |
+| বীজগণিত | 146 | 61 |
+| জ্যামিতি ও ত্রিকোণমিতি | 112 | 43 |
+| ধারা ও অনুক্রম | 37 | 23 |
 | সেট, বিন্যাস ও দ্বিপদী | 35 | 30 |
 | অসমতা | 17 | 16 |
 | সম্ভাবনা ও পরিসংখ্যান | 14 | 14 |

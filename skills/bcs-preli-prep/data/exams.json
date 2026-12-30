@@ -1152,5 +1152,85 @@
    "bangla-bhasha": 9,
    "english-literature": 5
   }
+ },
+ {
+  "name": "12th BCS",
+  "bcs": 12,
+  "date": "1991-01-01",
+  "kind": "general",
+  "note": "১০০ নম্বর (General, কোড সুরমা; uttoron slug \"12nd-bcs\"), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৫টি ব্ল্যাঙ্ক সমাধান; Q14/Q82/Q83 override)",
+  "questions": 100,
+  "sections": {
+   "bangla": 20,
+   "english": 16,
+   "bangladesh": 18,
+   "international": 12,
+   "science": 18,
+   "math": 16
+  },
+  "subjects": {
+   "bangladesh-affairs": 18,
+   "general-science": 18,
+   "math": 16,
+   "international-affairs": 12,
+   "bangla-sahitya": 11,
+   "english-language": 11,
+   "bangla-bhasha": 9,
+   "english-literature": 5
+  }
+ },
+ {
+  "name": "11th BCS",
+  "bcs": 11,
+  "date": "1991-10-17",
+  "kind": "general",
+  "note": "১০০ নম্বর (General; uttoron slug \"11st-bcs\"), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৩টি ব্ল্যাঙ্ক সমাধান; Q97 override)",
+  "questions": 100,
+  "sections": {
+   "bangla": 17,
+   "english": 16,
+   "bangladesh": 18,
+   "international": 17,
+   "science": 13,
+   "computer": 2,
+   "math": 17
+  },
+  "subjects": {
+   "bangladesh-affairs": 18,
+   "international-affairs": 17,
+   "math": 17,
+   "english-language": 14,
+   "general-science": 13,
+   "bangla-bhasha": 9,
+   "bangla-sahitya": 8,
+   "computer-ict": 2,
+   "english-literature": 2
+  }
+ },
+ {
+  "name": "10th BCS",
+  "bcs": 10,
+  "date": "1989-01-01",
+  "kind": "general",
+  "note": "১০০ নম্বর (General; uttoron slug \"10th-bcs\"), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ২টি ব্ল্যাঙ্ক সমাধান; কোনো override নেই)",
+  "questions": 100,
+  "sections": {
+   "bangla": 18,
+   "english": 16,
+   "bangladesh": 18,
+   "international": 17,
+   "science": 15,
+   "math": 16
+  },
+  "subjects": {
+   "bangladesh-affairs": 18,
+   "international-affairs": 17,
+   "math": 16,
+   "general-science": 15,
+   "english-language": 13,
+   "bangla-bhasha": 12,
+   "bangla-sahitya": 6,
+   "english-literature": 3
+  }
  }
 ]

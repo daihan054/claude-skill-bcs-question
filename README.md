@@ -1,7 +1,7 @@
 # bcs-preli-prep: an AI skill for the BCS preliminary exam
 
 This skill gives an AI assistant (Claude, Gemini, Antigravity and other agents) a bank of real BCS preliminary
-questions: 5,000+ MCQs from the 13th to the 50th BCS, each tagged with its paper, section and subtopic, with a
+questions: 5,000+ MCQs from the 10th to the 50th BCS, each tagged with its paper, section and subtopic, with a
 Bangla explanation.
 
 With the skill installed, the AI can:
@@ -99,8 +99,8 @@ enough, because a skill's data files can be added only by uploading them.
    and do not upload the `skills/bcs-preli-prep` folder itself. The Gemini zip is built to pass Gemini's upload checks:
    `SKILL.md` sits at its first level, it holds only `.md`, `.py` and `.txt` files (the file types the upload dialog
    lists), the large JSON data is split into `.txt` parts of under 300 KB each, and it has no hidden files such as
-   `.DS_Store`. It is also slimmed to under 1.5 million characters of text, because Gemini refuses a larger skill:
-   it holds all 5,132 MCQs with their answers, papers and subtopics, but not the bank's long explanations, so in
+   `.DS_Store`. It is also slimmed to under 1.6 million characters of text, because Gemini refuses a larger skill:
+   it holds all 5,432 MCQs with their answers, papers and subtopics, but not the bank's long explanations, so in
    Gemini the explanations come from Gemini itself.
 2. In Gemini, open **Customize → Skills**. If you don't see Customize, look under **More**.
 3. Click **Create → Upload** and choose the zip. Do not unzip it first.
@@ -185,8 +185,7 @@ the update. People who uploaded a zip (claude.ai, Gemini) must upload the new on
 
 ## Limits
 
-- The bank covers the 13th to the 50th BCS. It holds 182 of the 50th BCS's questions, and the 10th–12th BCS are not
-  in it yet.
+- The bank covers the 10th to the 50th BCS. It holds 182 of the 50th BCS's questions.
 - About 2% of the records are picture questions without the picture, reading questions without the passage, or
   questions that BPSC cancelled. The skill flags them and keeps them out of mock tests.
 - A suggestion is a probability taken from past papers, not a promise about the next one.
