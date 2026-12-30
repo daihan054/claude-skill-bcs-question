@@ -193,7 +193,8 @@ def main():
             elif len({re.sub(r"\s+", "", x) for x in o}) < len(o) and not all(re.fullmatch(r"চিত্র \(.\)", x) for x in o):
                 issues.append("duplicate-options")
             if re.search(r"চিত্রভিত্তিক|চিত্রনির্ভর|চিত্র আকারে|ছবি আকারে|নিচের চিত্রে|চিত্রে প্রদর্শিত|চিত্র অনুসারে|"
-                         r"প্রদত্ত চিত্র|চিত্র/", q) or (o and all(re.fullmatch(r"চিত্র \(.\)", x) for x in o)):
+                         r"প্রদত্ত চিত্র|চিত্র/", q) or "চিত্র ছাড়া" in expl or (
+                             o and all(re.fullmatch(r"চিত্র \(.\)", x) for x in o)):
                 issues.append("figure-missing")
             if q.startswith("[Passage"):
                 issues.append("passage-not-included")
